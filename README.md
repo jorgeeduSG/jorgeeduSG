@@ -67,13 +67,13 @@ Right now, my stack in study is **JavaScript** and **Git**.
 
 <div align="center">
 
-<img width="49%" src="https://raw.githubusercontent.com/jorgeeduSG/jorgeeduSG/main/profile-summary-card-output/nord_dark/0-profile-details.svg" alt="Profile details"/>
-<img width="49%" src="https://raw.githubusercontent.com/jorgeeduSG/jorgeeduSG/main/profile-summary-card-output/nord_dark/3-stats.svg" alt="GitHub Stats"/>
+<img height="165" src="https://raw.githubusercontent.com/jorgeeduSG/jorgeeduSG/main/profile-summary-card-output/nord_dark/3-stats.svg" alt="GitHub Stats"/>
+<img height="165" src="https://raw.githubusercontent.com/jorgeeduSG/jorgeeduSG/main/profile-summary-card-output/nord_dark/2-most-commit-language.svg" alt="Top Languages by Commit"/>
 
-<img width="49%" src="https://raw.githubusercontent.com/jorgeeduSG/jorgeeduSG/main/profile-summary-card-output/nord_dark/2-most-commit-language.svg" alt="Most commit language"/>
-<img width="49%" src="https://raw.githubusercontent.com/jorgeeduSG/jorgeeduSG/main/profile-summary-card-output/nord_dark/1-repos-per-language.svg" alt="Top Languages"/>
+<br/>
 
-<img width="98%" src="https://raw.githubusercontent.com/jorgeeduSG/jorgeeduSG/main/profile-summary-card-output/nord_dark/4-productive-time.svg" alt="Productive time"/>
+<img height="165" src="https://raw.githubusercontent.com/jorgeeduSG/jorgeeduSG/main/profile-summary-card-output/nord_dark/1-repos-per-language.svg" alt="Top Languages by Repo"/>
+<img height="165" src="https://raw.githubusercontent.com/jorgeeduSG/jorgeeduSG/main/profile-summary-card-output/nord_dark/4-productive-time.svg" alt="Productive time"/>
 
 <br/>
 
@@ -82,7 +82,6 @@ Right now, my stack in study is **JavaScript** and **Git**.
 </div>
 
 <br/>
-
 <!-- ===================== SNAKE ===================== -->
 <div align="center">
 

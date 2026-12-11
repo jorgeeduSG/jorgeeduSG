@@ -77,8 +77,7 @@ Right now, my stack in study is **JavaScript** and **Git**.
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=jorgeeduSG&hide_border=true&background=0A1F44&ring=4A7FD4&fire=4A7FD4&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=DDE6F5&sideLabels=DDE6F5&dates=9FB3D9" alt="GitHub Streak"/>
-
+<img width="710" src="https://streak-stats.demolab.com?user=jorgeeduSG&hide_border=true&background=0A1F44&ring=4A7FD4&fire=4A7FD4&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=DDE6F5&sideLabels=DDE6F5&dates=9FB3D9" alt="GitHub Streak"/>
 </div>
 
 <br/>

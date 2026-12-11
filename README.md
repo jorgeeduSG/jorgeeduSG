@@ -67,20 +67,17 @@ Right now, my stack in study is **JavaScript** and **Git**.
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=jorgeeduSG&show_icons=true&hide_border=true&bg_color=0A1F44&title_color=FFFFFF&icon_color=4A7FD4&text_color=DDE6F5" alt="GitHub Stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jorgeeduSG&layout=compact&hide_border=true&bg_color=0A1F44&title_color=FFFFFF&text_color=DDE6F5" alt="Top Languages"/>
+<img width="49%" src="https://raw.githubusercontent.com/jorgeeduSG/jorgeeduSG/main/profile-summary-card-output/nord_dark/0-profile-details.svg" alt="Profile details"/>
+<img width="49%" src="https://raw.githubusercontent.com/jorgeeduSG/jorgeeduSG/main/profile-summary-card-output/nord_dark/3-stats.svg" alt="GitHub Stats"/>
+
+<img width="49%" src="https://raw.githubusercontent.com/jorgeeduSG/jorgeeduSG/main/profile-summary-card-output/nord_dark/2-most-commit-language.svg" alt="Most commit language"/>
+<img width="49%" src="https://raw.githubusercontent.com/jorgeeduSG/jorgeeduSG/main/profile-summary-card-output/nord_dark/1-repos-per-language.svg" alt="Top Languages"/>
+
+<img width="98%" src="https://raw.githubusercontent.com/jorgeeduSG/jorgeeduSG/main/profile-summary-card-output/nord_dark/4-productive-time.svg" alt="Productive time"/>
 
 <br/>
 
 <img src="https://streak-stats.demolab.com?user=jorgeeduSG&hide_border=true&background=0A1F44&ring=4A7FD4&fire=4A7FD4&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=DDE6F5&sideLabels=DDE6F5&dates=9FB3D9" alt="GitHub Streak"/>
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=jorgeeduSG&bg_color=0A1F44&color=DDE6F5&line=4A7FD4&point=FFFFFF&area=true&area_color=4A7FD4&hide_border=true" alt="Activity Graph" width="95%"/>
-
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=jorgeeduSG&theme=onedark&no-frame=true&no-bg=true&margin-w=8&column=7" alt="GitHub Trophies"/>
 
 </div>
 
